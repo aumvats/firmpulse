@@ -1,0 +1,8 @@
+{
+  "project_id": "project-1774244833",
+  "critic_verdict": "VERDICT:REWRITE",
+  "total_score": 35,
+  "min_score": 5,
+  "ran_refiner": true,
+  "final_status": "queued"
+}
